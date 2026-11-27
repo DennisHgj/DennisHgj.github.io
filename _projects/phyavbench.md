@@ -20,8 +20,9 @@ PhyAVBench goes beyond audio-video synchronization to ask whether a generation m
 - **Six physical dimensions:** covers sound-source mechanics, fluid and aerodynamic effects, propagation environments, observer physics, time and causality, and complex coupling.
 - **Grounded in newly collected data:** the current public release builds on PhyAV-Sound-11K, with 11,605 videos, 25.5 hours of audio-video, and 184 participants, and evaluates 17 representative models.
 
-I contributed as a core author. The work was selected for an oral presentation at ACM Multimedia 2026.
+I was a core contributor to PhyAVBench. The paper was selected for an oral presentation and received the **Outstanding Paper Award** at ACM Multimedia 2026.
 
 - [Project page](https://imxtx.github.io/PhyAVBench/)
 - [Paper](https://arxiv.org/abs/2512.23994)
 - [Code and benchmark](https://github.com/imxtx/PhyAVBench)
+- [ACM Multimedia 2026 awards](https://2026.acmmm.org/site/awards.html)

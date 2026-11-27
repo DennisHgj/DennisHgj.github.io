@@ -10,7 +10,7 @@ lang: zh
 
 ## 个人简介
 
-香港科技大学（广州）人工智能博士研究生，具备 5 年以上多模态算法研发与科研经历，方向覆盖音视频学习、低资源语音识别、多模态大模型、多智能体、音频伪造检测与大模型不确定性。论文及成果发表于 IEEE TPAMI、NeurIPS、IEEE/ACM TASLP、ACM Multimedia、ICASSP 等；兼具学术研究、数据集与评测基准构建和工业视觉算法经验。
+香港科技大学（广州）人工智能博士研究生，具备 5 年以上多模态算法研发与科研经历，研究聚焦多模态基座模型的能力保持与协同增益、音视频生成的物理一致性评测、大语言模型可靠性，以及多模态时序理解。论文及成果发表于 IEEE TPAMI、NeurIPS、IEEE/ACM TASLP、ACM Multimedia、ICASSP 等；兼具学术研究、数据集与评测基准构建和工业视觉算法经验。
 
 ## 核心能力
 
@@ -52,15 +52,15 @@ lang: zh
 - [Cued-Agent](/zh/projects/cued-agent/)：多智能体自动线索语识别，ACM Multimedia 2025 口头报告与 Student Travel Award。
 - [STF-ACSR](/zh/projects/stf-acsr/)：基于多模态大模型手势建模的半免训练线索语识别，ICASSP 2026。
 - [Semantic Modulated Prompting](/zh/projects/semantic-modulated-prompting/)：参数高效的小样本音视频分类，IEEE/ACM TASLP 2026。
-- [PhyAVBench](/zh/projects/phyavbench/)：面向文本到音视频生成的物理规律评测基准，ACM Multimedia 2026 口头报告。
-- [WebUAV-3M](/zh/projects/webuav-3m/)：百万级多模态无人机跟踪基准，IEEE TPAMI 2023，共同第一作者。
+- [PhyAVBench](/zh/projects/phyavbench/)：面向文本到音视频生成的物理规律评测基准，ACM Multimedia 2026 口头报告及杰出论文奖。
+- [WebUAV-3M](/zh/projects/webuav-3m/)：百万级多模态无人机跟踪基准，IEEE TPAMI 2023，共同第一作者。数据集入选 2026 年首届国产优秀空天智能数据集。
 
 ## 论文与奖项
 
 完整论文列表见[论文页面](/zh/publications/)。主要奖项包括：
 
-- 2026：ICME ESDD2 环境音频伪造检测挑战赛第 4 名
+- 2026：ACM Multimedia 杰出论文奖（PhyAVBench）；首届国产优秀空天智能数据集（WebUAV-3M）；ICME ESDD2 环境音频伪造检测挑战赛第 4 名
 - 2025：ACM Multimedia Student Travel Award；CVPR Workshop CV4Animals 杰出论文
-- 2024：ICSR 最佳学生论文提名
+- 2024：ICSR 最佳学生论文奖入围
 - 2023：深圳市优秀科技学术论文
 - 2018：电子科技大学优秀毕业生

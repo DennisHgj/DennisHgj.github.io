@@ -20,3 +20,5 @@ GLAD (Global-Local Adaptive Detector) studies speech deepfake detection under un
 - **SaniBoost augmentation:** noise sanitization and signal normalization reduce shortcut learning from environmental artifacts.
 
 The resulting system placed fourth in the Efficient Speech Deepfake Detection Challenge 2 at IEEE ICME 2026.
+
+- [GLAD preprint](https://arxiv.org/abs/2609.35411)

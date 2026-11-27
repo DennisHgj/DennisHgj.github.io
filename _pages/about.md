@@ -30,17 +30,17 @@ latest_posts:
   <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
   <div>
     <strong>Open to full-time opportunities</strong>
-    <span>Multimodal AI research and applied research roles</span>
+    <span>Multimodal foundation models and applied research · Expected graduation: July 2027</span>
   </div>
 </div>
 
-I am a Ph.D. candidate in Artificial Intelligence at **The Hong Kong University of Science and Technology (Guangzhou)**, advised by **Prof. Li Liu** and **Prof. Danny H. K. Tsang**. My research focuses on efficient and reliable multimodal intelligence, especially audio-visual understanding, cued speech recognition, multimodal large language models, and uncertainty estimation.
+I am a Ph.D. candidate in Artificial Intelligence at **The Hong Kong University of Science and Technology (Guangzhou)**, advised by **Prof. Li Liu** and **Prof. Danny H. K. Tsang**. I study how multimodal foundation models can integrate new input modalities while preserving their existing language capabilities, and how to measure when combining modalities actually improves performance.
 
-My recent work studies how language models and specialized agents can reason over visual speech and hand cues, how multimodal systems can learn from limited data, and how their confidence and authenticity can be assessed. I am also interested in audio deepfake detection and physically grounded evaluation of audio-visual generation.
+My recent work spans physically grounded evaluation of audio-video generation, uncertainty estimation for large language models, and data-efficient multimodal learning. I also develop methods that combine complementary visual signals and language models for accessible communication.
 
 Before my doctoral study, I worked on industrial computer vision, large-scale multimodal dataset construction, UAV tracking, and learning-assisted optimization. I received an M.A.I. from the Australian National University and a B.Eng. in Software Engineering from the University of Electronic Science and Technology of China.
 
-**Research interests:** audio-visual learning · multimodal large language models and agents · speech and cued speech recognition · trustworthy multimodal AI · model uncertainty · audio deepfake detection
+**Research interests:** multimodal foundation models · capability retention and cross-modal fusion · physically grounded generation evaluation · LLM reliability · temporal multimodal understanding
 
 I welcome conversations about research collaboration and multimodal AI opportunities.
 

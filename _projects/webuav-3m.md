@@ -21,7 +21,8 @@ WebUAV-3M addresses the limited scale, modality coverage, and scene diversity of
 - **Fine-grained evaluation:** seven scenario-constrained subsets and a unified comparison of more than 40 representative trackers.
 - **Scalable construction:** a semi-automatic annotation pipeline made dense labeling at this scale practical.
 
-I contributed as a co-first author and helped build the dataset tooling and multimodal benchmark. The work was published in IEEE Transactions on Pattern Analysis and Machine Intelligence.
+I contributed as a co-first author and helped build the dataset tooling and multimodal benchmark. The work was published in IEEE Transactions on Pattern Analysis and Machine Intelligence. In May 2026, the dataset was selected for the inaugural Chinese Outstanding Aerospace Intelligence Datasets (首届国产优秀空天智能数据集).
 
 - [Paper](https://arxiv.org/abs/2201.07425)
 - [Code and dataset](https://github.com/983632847/WebUAV-3M)
+- [2026 dataset selection announcement](https://aircas.cas.cn/cygnlj/xkzy/xwdt/202606/t20260609_8219387.html)
